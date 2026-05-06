@@ -47,6 +47,7 @@ SPREADSHEET_ID="SPREADSHEET_ID"
 }
 ```
 -> Here in command, paste the runnable python.exe file path of working directory, in "args" paste the absolute path of expense_Server.py file, paste the values of env here in "env".
+
 9) Now after these steps our google spreadsheet is connected successfully and MCP Client is also configured correctly now to test it, give prompt to your AI IDE, Like this "date : 06/05/2026 , category : fuel , expense : 200 inr , add it into spreadsheet", now this command will automatically append those details on that spreadsheet.
 
 10) To run server manually run this command:
