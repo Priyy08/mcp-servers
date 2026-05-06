@@ -1,0 +1,30 @@
+# Demo Server Client Code
+{
+  "mcpServers": {
+    "my-mcp-server": {
+      "command": "C:\\Users\\Acer\\Desktop\\mcp-server\\venv\\Scripts\\fastmcp.exe",
+      "args": [
+        "run",
+        "server.py"
+      ],
+      "cwd": "C:\\Users\\Acer\\Desktop\\mcp-server"
+    }
+  }
+}
+
+
+# google spreadsheet connection:
+{
+  "mcpServers": {
+    "google-sheets-expense": {
+      "command": "c:/Users/Acer/Desktop/mcp-server/venv/Scripts/python.exe",
+      "args": [
+        "c:/Users/Acer/Desktop/mcp-server/expense_server.py"
+      ],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "c:/Users/Acer/Desktop/mcp-server/credentials.json",
+        "SPREADSHEET_ID": "1oyPFpd-y5BYAUCM1uUWQXx2_mOkol_fCZcwsjsO6MWY"
+      }
+    }
+  }
+}

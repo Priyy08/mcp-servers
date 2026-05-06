@@ -1,0 +1,4 @@
+fastmcp
+gspread
+google-auth
+python-dotenv
